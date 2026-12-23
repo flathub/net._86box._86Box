@@ -77,14 +77,10 @@ modules:
           type: git
 
   - name: 86box
-    buildsystem: cmake-ninja
-    build-options:
-      arch:
-        aarch64:
-          config-opts:
-            - -DNEW_DYNAREC=ON
+    buildsystem: cmake-ninja            
     config-opts:
       - -DUSE_QT6=ON
+      - -DNEW_DYNAREC=ON
     sources:
       - type: git
         url: https://github.com/86Box/86Box.git
